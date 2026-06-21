@@ -1,0 +1,1 @@
+Git Concepts Learned: 1. Repositories 2. Commits 3. Staging 4. Branching 5. Merging
