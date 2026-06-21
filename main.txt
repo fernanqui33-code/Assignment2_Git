@@ -1,1 +1,2 @@
 Assignment 2: Introduction to Git Version Control System 2026.
+"Simulated line added by an external collaborator."
